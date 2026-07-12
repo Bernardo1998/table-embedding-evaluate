@@ -1,0 +1,59 @@
+# Virtual environment
+venv_deapstack/
+venv/
+.env/
+
+# External reference code
+AutoDiffusion/
+
+# Data artifacts
+*.zip
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+
+# Model checkpoints and outputs
+*.pt
+*.pth
+*.pkl
+*.onnx
+*.bin
+checkpoints/
+outputs/
+logs/
+
+# Python bytecode and cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Claude settings
+.claude/
+
+# Jupyter notebooks (optional - comment out if you want to track them)
+# *.ipynb
+.ipynb_checkpoints/
+
+# Test outputs and temp files
+*.tmp
+*.log
+temp/
+tmp/
